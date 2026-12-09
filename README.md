@@ -26,9 +26,9 @@ Orders are rising but money is not. **Where does the business stand against its 
 |---|---|
 | Total revenue (2020 to 2022) | **£24.91M** against a target of £27.41M (90.9%) |
 | Total profit | **£10.46M** against a target of £11.50M (91.0%) |
-| Total orders | About 56K against a target of 62K |
-| Latest year | Revenue £9.19M (-1.49% on £9.32M), profit £3.89M (-1.97%), orders 29.48K (+23.17% on 23.94K) |
-| Customers | About 17,000, with estimated revenue of £1.43K each |
+| Total orders | About 56K order lines (25,164 distinct orders) against a target of 62K |
+| Latest year | Revenue £9.19M (-1.49% on £9.32M), profit £3.89M (-1.97%), order lines 29.48K (+23.17% on 23.94K) |
+| Customers | 17,416, with revenue of about £1.43K each |
 | Products | 124 |
 | Return rate | 2.17% overall. Bikes 3.08%, clothing 2.16%, accessories 1.95% |
 
@@ -60,7 +60,9 @@ Orders are rising but money is not. **Where does the business stand against its 
 
 ## What stands out
 
-- **More orders, less money per order.** Orders rose 23.17% but revenue fell 1.49%. Dividing the dashboard's figures, revenue per order fell from about £389 to about £312, a drop of about 20%. Customers are buying cheaper items or discounts are deeper.
+The yearly, revenue, profit, return-rate and category figures below were recalculated from the source files in `data/` and match the report.
+
+- **More order lines, less money per line.** Order lines rose 23.17% and units sold 25.1%, but revenue fell 1.49%. Revenue per order line fell from £389.60 to £311.60, about 20%. The mix moved towards cheap accessories and clothing, since bike units were flat (5,610 to 5,689).
 - **Accessories carry the volume.** They are 57,809 of 84,174 units sold (68.7%), led by the Water Bottle - 30 oz. with 3,983 orders and £39,755 revenue.
 - **Bikes come back most** at 3.08%, against 1.95% for accessories.
 - **Three countries make most of the money.** United States £7.9M, Australia £7.4M and the United Kingdom £2.9M, out of £24.9M.
@@ -68,18 +70,22 @@ Orders are rising but money is not. **Where does the business stand against its 
 
 ## Limits
 
-- Only the exported report is included here. The `.pbix` file and the underlying data are not in this repository, so the figures could not be recalculated from source.
-- The profit margin is about 42% (£10.46M on £24.91M), which is unusually high for a retailer. Check whether cost of goods includes freight, returns and overheads.
-- "Revenue per order" above is worked out from the dashboard's own numbers, not a measure in the report.
+- **"Orders" are order lines.** The 56K total and the yearly 29.48K count rows in the sales files. Distinct orders are 25,164 in total, and grew 10.7% in the latest year (11,839 against 10,695), not 23.17%.
+- **2020 contains only bikes.** All 2,630 order lines in 2020 are bike sales, one unit each (£6.4M). Accessories and clothing first appear in 2021. The category shares, the "growth since mid-2021" and the three-year totals reflect a product range that widened, so 2021 against 2022 is the fair comparison.
+- **Profit is price minus product cost.** Margin is 42% (£10.46M on £24.91M) because it excludes freight, discounts, returns and overheads. Returns (1,828 units, 2.17%) are reported separately and are not taken off revenue.
+- **Product count.** The product card shows 124. The sales files contain 130 distinct products sold, out of 293 in the product list. The card's filter is not visible in the exported report.
 - Targets are given without explanation of how they were set.
-- The weekly charts show a sharp fall at the end of the period, which the report itself flags for investigation. It may reflect an incomplete final week.
+- The weekly charts fall sharply at the end of the period, which the report itself flags. It may reflect an incomplete final week.
 - The recommendations page has a stray "22" after the customer-segments recommendation.
+- The customer file has six damaged rows (key "30---") that match no sales.
 
 ## Files
 
 | File | Purpose |
 |---|---|
+| `Sales_Analysis_Report.pbix` | The Power BI Desktop report |
 | `Retail_Sales_Analysis_Dashboard.pdf` | The four-page report exported from Power BI Desktop |
+| `data/` | Source files: sales 2020 to 2022, customers, products, categories, territories and returns |
 | `assets/` | Page images used in this README and the logo |
 
 ## Author
