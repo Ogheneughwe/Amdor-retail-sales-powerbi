@@ -73,7 +73,7 @@ The yearly, revenue, profit, return-rate and category figures below were recalcu
 - **"Orders" are order lines.** The 56K total and the yearly 29.48K count rows in the sales files. Distinct orders are 25,164 in total, and grew 10.7% in the latest year (11,839 against 10,695), not 23.17%.
 - **2020 contains only bikes.** All 2,630 order lines in 2020 are bike sales, one unit each (£6.4M). Accessories and clothing first appear in 2021. The category shares, the "growth since mid-2021" and the three-year totals reflect a product range that widened, so 2021 against 2022 is the fair comparison.
 - **Profit is price minus product cost.** Margin is 42% (£10.46M on £24.91M) because it excludes freight, discounts, returns and overheads. Returns (1,828 units, 2.17%) are reported separately and are not taken off revenue.
-- **Product count.** The product card shows 124. The sales files contain 130 distinct products sold, out of 293 in the product list. The card's filter is not visible in the exported report.
+- **Product count.** The product card shows 124 because the `Total Products` measure counts distinct products in the returns table. The sales files contain 130 distinct products sold, out of 293 in the product list.
 - Targets are given without explanation of how they were set.
 - The weekly charts fall sharply at the end of the period, which the report itself flags. It may reflect an incomplete final week.
 - The recommendations page has a stray "22" after the customer-segments recommendation.
@@ -84,6 +84,7 @@ The yearly, revenue, profit, return-rate and category figures below were recalcu
 | File | Purpose |
 |---|---|
 | `Sales_Analysis_Report.pbix` | The Power BI Desktop report |
+| `DAX_Measures.md` | All 26 DAX measures and the calculated columns, with plain-English notes |
 | `Retail_Sales_Analysis_Dashboard.pdf` | The four-page report exported from Power BI Desktop |
 | `data/` | Source files: sales 2020 to 2022, customers, products, categories, territories and returns |
 | `assets/` | Page images used in this README and the logo |
